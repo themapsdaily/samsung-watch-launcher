@@ -1,0 +1,9 @@
+# Batch 3: non-essential services. Phone-link, sensors, update, Play, messaging all kept.
+com.sec.android.easyMover   # Smart Switch (setup only)
+com.samsung.android.wear.smartswitchassistant
+com.sec.android.app.samsungapps   # Galaxy Store (Play Store present)
+com.samsung.android.video.wearable   # video player
+com.sec.android.diagmonagent   # diagnostics/telemetry
+com.samsung.android.dqagent
+com.samsung.android.watch.selfdiagnostics
+com.samsung.android.scloud   # Samsung Cloud

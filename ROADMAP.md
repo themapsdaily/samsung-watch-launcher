@@ -3,7 +3,7 @@
 Status: **Open**, **Spike** (feasibility unknown, test first). Nothing is tested on the watch yet.
 
 ## 0. Facts to settle first
-- [ ] Exact model (Watch4/5/6/7/Ultra?) and One UI Watch version. Run `watch.py check`.
+- [x] Model: Galaxy Watch4 (SM-R860), One UI Watch 8.0, Wear OS 6.0 (Android 16). Goal: Pixel Watch style, Google apps instead of Samsung ones. See `debloat/google-replacements.md`.
 - [x] Wear OS confirmed (Galaxy Watch 4 or later), so the adb route applies. Still need the exact model from `watch.py check`.
 
 ## 1. Debloat

@@ -1,0 +1,26 @@
+# Batch 2: Samsung Pay + unused watch faces. Active face is watchface.typography (kept, plus helpers).
+com.samsung.android.samsungpay.gear   # Samsung Pay
+com.samsung.android.watch.watchface.analogmodular
+com.samsung.android.watch.watchface.analoguefont
+com.samsung.android.watch.watchface.animal
+com.samsung.android.watch.watchface.aremoji
+com.samsung.android.watch.watchface.basicclock
+com.samsung.android.watch.watchface.basicdashboard
+com.samsung.android.watch.watchface.bespoke
+com.samsung.android.watch.watchface.bitmoji
+com.samsung.android.watch.watchface.digitalfont
+com.samsung.android.watch.watchface.digitalmodular
+com.samsung.android.watch.watchface.dualwatch
+com.samsung.android.watch.watchface.endangeredanimal
+com.samsung.android.watch.watchface.healthmodular
+com.samsung.android.watch.watchface.large
+com.samsung.android.watch.watchface.livewallpaper
+com.samsung.android.watch.watchface.myphoto
+com.samsung.android.watch.watchface.mystyle
+com.samsung.android.watch.watchface.premiumanalog
+com.samsung.android.watch.watchface.simpleanalogue
+com.samsung.android.watch.watchface.simpleclassic
+com.samsung.android.watch.watchface.simplecomplication
+com.samsung.android.watch.watchface.superfiction
+com.samsung.android.watch.watchface.tickingsound
+com.samsung.android.watch.watchface.together

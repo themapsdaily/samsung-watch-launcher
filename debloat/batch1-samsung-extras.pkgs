@@ -1,2 +1,19 @@
-# Fill from `watch.py dump`. Verify every name on your own watch before use.
-# One package per line, comments after #.
+# Batch 1: low-risk extras, verified present on this SM-R860. Reversible via watch.py enable.
+com.samsung.sree            # Samsung Global Goals
+com.samsung.sree.digital
+com.samsung.sree.classic
+com.samsung.sree.spin
+com.samsung.sree.countdown
+com.sds.emm.cloud.knox.samsung   # Knox enterprise management
+com.microsoft.office.outlook
+com.samsung.android.oneconnect   # SmartThings
+com.google.android.apps.wearable.retailattractloop   # retail demo loop
+com.sec.android.app.factorykeystring   # factory/test apps
+com.sec.android.app.hwmoduletest
+com.sec.android.app.servicemodeapp
+com.sec.android.app.wlantest
+com.sem.factoryapp
+com.sec.facatfunction
+com.samsung.android.bixby.agent   # Bixby; Google Assistant is installed
+com.samsung.android.bixby.wakeup
+com.samsung.android.gallery.watch   # Photos/Gallery, user does not need
